@@ -1,0 +1,669 @@
+.navbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:black;
+
+}
+
+
+.logo{
+
+    color:red;
+    font-size:35px;
+    font-weight:bold;
+
+}
+
+
+.signin{
+
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+
+.hero{
+
+    height:500px;
+
+    background-image:
+    linear-gradient(to right, black, transparent),
+    url("https://wallpapercave.com/wp/wp1917154.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+.hero-content{
+
+    margin-left:50px;
+
+    width:450px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+}
+
+
+.hero-content p{
+
+    font-size:18px;
+
+    line-height:1.5;
+
+    margin-bottom:20px;
+
+}
+
+
+.hero-content button{
+
+    padding:12px 25px;
+
+    margin-right:10px;
+
+    border:none;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+
+
+.row{
+
+    margin-left:40px;
+    margin-top:30px;
+
+}
+
+
+.row h2{
+
+    color:white;
+    font-size:24px;
+
+}
+
+
+.movies{
+
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding:20px 0;
+
+}
+
+
+.movies::-webkit-scrollbar{
+
+    display:none;
+
+}
+
+
+
+.movie-card{
+
+    min-width:180px;
+    cursor:pointer;
+    transition:transform 0.3s;
+
+}
+
+
+
+.movie-card img{
+
+    width:180px;
+    height:270px;
+    object-fit:cover;
+    border-radius:8px;
+
+}
+
+
+
+.movie-card:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.movie-card h3{
+
+    color:white;
+    font-size:16px;
+
+}
+
+
+
+.movie-card p{
+
+    color:white;
+
+}
+
+.modal{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.8);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+
+
+.modal-content{
+
+    position:relative;
+
+}
+
+
+
+.modal iframe{
+
+    border-radius:10px;
+
+}
+
+
+
+.close{
+
+    position:absolute;
+
+    right:0;
+    top:-40px;
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+}
+
+
+.search-box{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:10px;
+
+    margin:30px;
+
+}
+
+
+.search-box input{
+
+    width:300px;
+
+    padding:12px;
+
+    font-size:16px;
+
+    border-radius:5px;
+
+    border:none;
+
+}
+
+
+.search-box button{
+
+    padding:12px 25px;
+
+    background:#e50914;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+body{
+
+    margin:0;
+    background:black;
+    color:white;
+
+}
+
+
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin:40px 0;
+
+}
+
+
+
+.search-box input{
+
+    width:350px;
+
+    padding:15px;
+
+    font-size:18px;
+
+    border-radius:5px;
+
+    border:none;
+
+}
+
+
+
+.search-box button{
+
+
+    padding:15px 30px;
+
+    background:#e50914;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+
+}
+
+
+.details{
+
+    min-height:100vh;
+
+    background:black;
+
+    color:white;
+
+    display:flex;
+
+    gap:40px;
+
+    padding:50px;
+
+}
+
+
+.details img{
+
+    width:300px;
+
+    height:450px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+.details-info{
+
+    max-width:600px;
+
+}
+
+
+.details-info h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+
+.details-info p{
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    margin-bottom:15px;
+
+}
+
+
+.trailer-btn{
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    background:#e50914;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+.trailer-btn:hover{
+
+    background:#f40612;
+
+    transform:scale(1.05);
+
+}
+
+
+.back-btn{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    padding:10px 20px;
+
+    background:white;
+
+    color:black;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+@media(max-width:768px){
+
+
+.navbar{
+
+    padding:15px 20px;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+
+}
+
+
+.hero{
+
+    height:400px;
+
+}
+
+
+.hero-content{
+
+    margin-left:20px;
+
+    width:300px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:35px;
+
+}
+
+
+.search-box{
+
+    flex-direction:column;
+
+}
+
+
+.search-box input{
+
+    width:80%;
+
+}
+
+
+
+.row{
+
+    margin-left:20px;
+
+}
+
+
+
+.movie-card{
+
+    min-width:140px;
+
+}
+
+
+
+.movie-card img{
+
+    width:140px;
+
+    height:210px;
+
+}
+
+
+
+.details{
+
+    flex-direction:column;
+
+    padding:30px;
+
+}
+
+
+
+.details img{
+
+    width:250px;
+
+    height:auto;
+
+}
+
+
+
+.details-info h1{
+
+    font-size:32px;
+
+}
+
+
+}
+
+
+.watch-btn{
+
+    margin-top:20px;
+
+    margin-left:15px;
+
+    padding:14px 30px;
+
+    background:white;
+
+    color:black;
+
+    border:none;
+
+    border-radius:5px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+
+.watch-btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+
+.nav-link{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+}
+
+
+.nav-link:hover{
+
+    color:#e50914;
+
+}
+
+
+.watchlist{
+
+    min-height:100vh;
+
+    background:black;
+
+    color:white;
+
+    padding:40px;
+
+}
+
+
+.watchlist h1{
+
+    font-size:35px;
+
+    margin-bottom:30px;
+
+}
+
+
+*{
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    margin:0;
+
+    background:black;
+
+    font-family:Arial, sans-serif;
+
+}
+
+
+button{
+
+    transition:0.3s;
+
+}
